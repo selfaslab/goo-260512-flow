@@ -1,6 +1,9 @@
 # FlowGuard AI
 
 한국투자증권(KIS) 수급 데이터를 불러와 DB에 저장하고, AI가 리스크 점수·의견을 보여 주는 로컬 웹앱입니다.
+<img width="1087" height="901" alt="flow0" src="https://github.com/user-attachments/assets/a415a0b5-3cf2-452e-9ef8-8b1f6f783965" />
+
+
 
 ## 보안 · 본인 API 키
 
@@ -20,6 +23,8 @@ npm run dev
 
 브라우저에서 [http://localhost:3000](http://localhost:3000) 을 엽니다.
 
+<img width="957" height="622" alt="flow" src="https://github.com/user-attachments/assets/ca14d6f3-1b4c-4dad-b357-bc78b30364a0" />
+
 ## API 키 넣는 곳 (`.env.local`)
 
 프로젝트 **루트**에 `.env.local` 을 만들고 아래 이름으로만 채웁니다. (대소문자 그대로)
@@ -36,6 +41,7 @@ npm run dev
 선택: `GEMINI_MODEL`, `KIS_USER_AGENT`, `KIS_DEBUG_FIELDS` — 자세한 주석은 `.env.example` 참고.
 
 **정리:** 커밋·푸시되는 것은 **`.env.example`(빈 값)** 뿐이고, **`.env.local`은 절대 올리지 마세요.**
+
 
 ## DB 한 번만
 
